@@ -5,7 +5,7 @@ Software engineer at [@siemens](https://github.com/siemens) and Master's student
 ### ⭐ **My favourite Projects**
 
 **⚛️ Quantum vs. Classical Machine Learning**  
-  Can quantum models beat classical ones? For my student research thesis I extended [Xanadu's benchmark](https://github.com/XanaduAI/qml-benchmarks) with five more models and let quantum models loose on stock prices and credit card fraud. My quantum LSTM made smaller errors than the classical one, but both did worse than simply guessing the average price. So no quantum advantage here ;). The [project](https://github.com/Cha1tanyaa/QML-Benchmarking) shows what I learned along the way.
+  Can quantum models beat classical ones? For my student research thesis I extended [Xanadu's benchmark](https://github.com/XanaduAI/qml-benchmarks) with five more models and let quantum models loose on stock prices and credit card fraud. Feel free to look into the [project](https://github.com/Cha1tanyaa/QML-Benchmarking)!
 
 **♻️ Material Classification**  
   Glass, metal, paper or plastic? Together with [Lukas](https://github.com/Lukic-sys) I trained a CNN that sorts waste from photos. It gets about 72% right, so don't fire your recycling plant just yet. We also wrote a paper about it, which you can find in the [project](https://github.com/Cha1tanyaa/Material-Classification).
