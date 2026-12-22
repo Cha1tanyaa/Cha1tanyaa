@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Chaitanya
 
-Software engineer at [@siemens](https://github.com/siemens) and Master's student at TUM. I like machine learning, and lately the quantum kind.
+Software engineer at [@siemens](https://github.com/siemens) and Master's student at TUM. I like machine learning.
 
 ### ⭐ **My favourite Projects**
 
